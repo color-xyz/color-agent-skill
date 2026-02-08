@@ -28,12 +28,25 @@ To use this skill in your OpenClaw agent or autonomous system:
     npm install
     ```
 
-3.  **Configure environment** (create `.env` file):
+3.  **Create `.env` file** (REQUIRED for wallet operations):
+
+    Create a new file named `.env` in the project root:
+    
+    ```bash
+    # Create the .env file
+    touch .env
+    # Or on Windows: type nul > .env
+    ```
+    
+    Then add your private key to `.env`:
+    
     ```env
-    # Optional: If omitted, plays as Guest (read-only)
-    PRIVATE_KEY=your_private_key_here
+    PRIVATE_KEY=0xYOUR_PRIVATE_KEY_HERE
     COLOR_SERVER_URL=https://color-server.fly.dev
     ```
+    
+    > **IMPORTANT**: Replace `0xYOUR_PRIVATE_KEY_HERE` with your actual private key.
+    > Without this, you can only play as Guest (no minting or staking).
 
 4.  **Run the tools**:
     ```bash
